@@ -1,4 +1,4 @@
-const CACHE_NAME = "vinguide-1797789703758";
+const CACHE_NAME = "vinguide-1797876100410";
 
 const FILES_TO_CACHE = [
     "./",
